@@ -1,0 +1,18 @@
+{
+  "filename": "DimASR_candidate_8_competitive.zip",
+  "sha256": "599f50dc8df90b4690ca6fd7ee99a9d9b7885e7e2e604c2a1c3f94e31194dcef",
+  "bytes": 220281,
+  "members": {
+    "subtask_1/pred_eng_laptop.jsonl": "049445d657c8a88ee03110986616ff15e905c07ad3f766042757493a1013c5e9",
+    "subtask_1/pred_eng_restaurant.jsonl": "c28bd8c8a9121177ae4fb2ef6d62644c331600f7877c57264b0bfae83788b784",
+    "subtask_1/pred_jpn_finance.jsonl": "db2062ba92b0e7a3510bd4a0ee33a7f2d13d5ac4ac3c860a391ff09817b1aab8",
+    "subtask_1/pred_jpn_hotel.jsonl": "6f3ce45932f9cdd41daf4bf91e6fc7c48f1d08956d5074033f020dc8d165594e",
+    "subtask_1/pred_rus_restaurant.jsonl": "192fdb05314f84391e1ce597b7a8247676100049af2dc300b5b03e3abc6ca22f",
+    "subtask_1/pred_tat_restaurant.jsonl": "f58871da2651e88e780dd8ce592157f0589163ff74c49c0928bf4e6a7a574f7c",
+    "subtask_1/pred_ukr_restaurant.jsonl": "d0d21bc9798d8522d996193e876803e93e6403a24a243c6fee1b87f2ed1d27b5",
+    "subtask_1/pred_zho_finance.jsonl": "f914458dfc76f7c47bb2c7d1c07dddbde5e0532bb419896caf2fbe12795df5b4",
+    "subtask_1/pred_zho_laptop.jsonl": "714b06cc8c4329c23b4da496f2da359909ae96d5debe119a966e20e462a59e00",
+    "subtask_1/pred_zho_restaurant.jsonl": "53ae32c36959238737d74823fba31e37d9bab6605e7948bd624d871159dbbf72"
+  },
+  "unchanged_datasets_protected": true
+}

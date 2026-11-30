@@ -1,0 +1,150 @@
+{
+  "dataset": "tat_restaurant",
+  "variant": "opinion",
+  "policy": "opinion",
+  "tags": [
+    "tat_restaurant_opinion_s2026",
+    "tat_restaurant_opinion_s2027"
+  ],
+  "passed": true,
+  "baseline": {
+    "rmse": 1.8395963770644022,
+    "valence_rmse": 1.539140746419292,
+    "arousal_rmse": 1.0075517819051976
+  },
+  "seeds": [
+    {
+      "rmse": 1.464252354489184,
+      "valence_rmse": 1.1032075730126867,
+      "arousal_rmse": 0.9627917783584238
+    },
+    {
+      "rmse": 1.4763470579756037,
+      "valence_rmse": 1.1581075665037424,
+      "arousal_rmse": 0.9156350255423829
+    }
+  ],
+  "ensemble": {
+    "rmse": 1.4075600959564083,
+    "valence_rmse": 1.071528786677225,
+    "arousal_rmse": 0.9127165403622569
+  },
+  "uncertainty": {
+    "delta": -0.43203628110799386,
+    "ci95": [
+      -0.5558082791142115,
+      -0.30939466015465933
+    ],
+    "coordinate_ci95": [
+      [
+        -0.6067054845118679,
+        -0.17496244030503955
+      ],
+      [
+        -0.3321129086776081,
+        -0.026465368364018214
+      ]
+    ],
+    "groups": 239,
+    "conditional_on_fitted_models": true
+  },
+  "macro_delta": -0.043203628110799384,
+  "macro_ci": [
+    -0.055580827911421146,
+    -0.030939466015465933
+  ],
+  "bias": [
+    0.15027076060489072,
+    0.1997171751927521
+  ],
+  "prediction_std": [
+    1.5501540548343866,
+    0.675408208595568
+  ],
+  "gold_std": [
+    1.7989637121780444,
+    1.109259411348612
+  ],
+  "negative_transfer": false,
+  "scope": "Training-only fresh global-group split of previously studied corpus; conditional fitted-model uncertainty, not official score",
+  "locked_ablation_assessment": {
+    "plain": {
+      "seeds": [
+        {
+          "rmse": 1.527076802037813,
+          "valence_rmse": 1.1667451648329281,
+          "arousal_rmse": 0.9852254968589764
+        },
+        {
+          "rmse": 1.507806943763364,
+          "valence_rmse": 1.159984749315295,
+          "arousal_rmse": 0.9632845690744501
+        }
+      ],
+      "ensemble": {
+        "rmse": 1.4560020429767748,
+        "valence_rmse": 1.1029128421086298,
+        "arousal_rmse": 0.950539432040779
+      },
+      "uncertainty": {
+        "delta": -0.38359433408762733,
+        "ci95": [
+          -0.5025224538720031,
+          -0.2690915410952422
+        ],
+        "coordinate_ci95": [
+          [
+            -0.5671003993545416,
+            -0.13385048719850362
+          ],
+          [
+            -0.3100218657774749,
+            0.0180495477358262
+          ]
+        ],
+        "groups": 239,
+        "conditional_on_fitted_models": true
+      },
+      "not_used_to_change_selection": true
+    },
+    "opinion": {
+      "seeds": [
+        {
+          "rmse": 1.464252354489184,
+          "valence_rmse": 1.1032075730126867,
+          "arousal_rmse": 0.9627917783584238
+        },
+        {
+          "rmse": 1.4763470579756037,
+          "valence_rmse": 1.1581075665037424,
+          "arousal_rmse": 0.9156350255423829
+        }
+      ],
+      "ensemble": {
+        "rmse": 1.4075600959564083,
+        "valence_rmse": 1.071528786677225,
+        "arousal_rmse": 0.9127165403622569
+      },
+      "uncertainty": {
+        "delta": -0.43203628110799386,
+        "ci95": [
+          -0.5558082791142115,
+          -0.30939466015465933
+        ],
+        "coordinate_ci95": [
+          [
+            -0.6067054845118679,
+            -0.17496244030503955
+          ],
+          [
+            -0.3321129086776081,
+            -0.026465368364018214
+          ]
+        ],
+        "groups": 239,
+        "conditional_on_fitted_models": true
+      },
+      "not_used_to_change_selection": true
+    }
+  }
+}

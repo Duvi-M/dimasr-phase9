@@ -1,0 +1,7 @@
+{
+  "status": "historical evidence imported; no new model executed",
+  "source_protocol_sha256": "043b27e466b921d10165b503e97376091ffc1c95bba459d2fab2eec83281d886",
+  "source_group_protocol_sha256": "777215c423bf0e12123488960ab51477ee700ff39ec7c0d3c69b22ec8aac85c1",
+  "candidate8_sha256": "599f50dc8df90b4690ca6fd7ee99a9d9b7885e7e2e604c2a1c3f94e31194dcef",
+  "private_checkpoint_policy": "No existing private neural checkpoint required for baseline preservation. Tatar initialized RU/UK runs cannot be continued exactly; prepared new runs use public initialization in separate namespace."
+}

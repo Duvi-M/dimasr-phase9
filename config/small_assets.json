@@ -1,0 +1,6 @@
+{
+  "filename": "DimASR_small_baseline_inputs.zip",
+  "bytes": 823048,
+  "sha256": "5813565db263b490b7440a5558dde4f1bce3e549e4cb3d1fd9e5b4ae58353bc0",
+  "contents": "Only Candidate8 ZIP and ten exact sanitized input-only test files. No models, optimizer states or test labels."
+}

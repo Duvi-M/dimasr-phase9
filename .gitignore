@@ -1,0 +1,24 @@
+# Source repository: no datasets, weights, caches, credentials or environments.
+data/
+baseline/
+outputs/
+.venv*/
+__pycache__/
+*.pyc
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.joblib
+*.tar
+*.tar.gz
+*.zip
+*.part
+*.tmp
+*.pem
+.env
+credentials*.json
+session/
+received/
+# Explicit small competition predictions may accompany published results.
+!results/**/candidate_native_*.zip

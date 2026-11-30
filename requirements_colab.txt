@@ -1,0 +1,15 @@
+# Python3.11+; torch2.11.0 CUDA installed separately from official cu126 index.
+transformers==5.8.0
+tokenizers==0.22.2
+sentencepiece==0.2.1
+numpy==2.3.5
+scipy==1.17.1
+scikit-learn==1.8.0
+joblib==1.5.3
+safetensors==0.7.0
+huggingface-hub==1.14.0
+nbformat==5.10.4
+nbclient==0.10.4
+ipykernel==7.2.0
+matplotlib==3.10.9
+protobuf==5.29.6

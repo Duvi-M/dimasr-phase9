@@ -1,0 +1,53 @@
+{
+  "xlmr": {
+    "repo_id": "FacebookAI/xlm-roberta-base",
+    "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+    "directory": "outputs/pretrained",
+    "files": {
+      "model.safetensors": {
+        "sha256": "6fd4797bc397c3b8b55d6bb5740366b57e6a3ce91c04c77f22aafc0c128e6feb",
+        "bytes": 1115567652
+      },
+      "tokenizer_config.json": {
+        "sha256": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+        "bytes": 25
+      },
+      "sentencepiece.bpe.model": {
+        "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+        "bytes": 5069051
+      },
+      "config.json": {
+        "sha256": "d66ed8cd4f2a93b358c245e50736fa389ed4f35c0bae7aad0b32abb20c62b579",
+        "bytes": 615
+      },
+      "tokenizer.json": {
+        "sha256": "a898ea75433890f6610f4e470b8ebeb0c21dce5c8dd61f892eb09eb5919d2e2c",
+        "bytes": 9096718
+      }
+    }
+  },
+  "mdeberta": {
+    "repo_id": "microsoft/mdeberta-v3-base",
+    "revision": "a0484667b22365f84929a935b5e50a51f71f159d",
+    "directory": "outputs/phase9_cuda_native_v1/pretrained",
+    "files": {
+      "tokenizer_config.json": {
+        "sha256": "3f3978e0c036f2c2588cac34a6047cbb0af0b0dc1814254e291028529805496d",
+        "bytes": 52
+      },
+      "config.json": {
+        "sha256": "bcffcd343dc5efa5ef2d5a58d2b405eed108f01cc45b48d0a907b333ec41801f",
+        "bytes": 579
+      },
+      "spm.model": {
+        "sha256": "13c8d666d62a7bc4ac8f040aab68e942c861f93303156cc28f5c7e885d86d6e3",
+        "bytes": 4305025
+      },
+      "pytorch_model.bin": {
+        "sha256": "6f89419baf0f1aaad5cab7d53901e36a8c1af8f6b4ab58b15db9af32df656ead",
+        "bytes": 1332809049
+      }
+    },
+    "generated_tokenizer_sha256": "685a1cc207be922879b1a9569cf2f4a781223401b07393a1062497f47232dafc"
+  }
+}

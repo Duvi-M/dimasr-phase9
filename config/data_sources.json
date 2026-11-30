@@ -1,0 +1,527 @@
+{
+  "train_dev": [
+    {
+      "dataset": "eng_laptop",
+      "split": "dev",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/eng/eng_laptop_dev_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "56e04afe9d84e925ccaa5209a4f4f68e9e6581f8a82cab71f36e2a65e8f12e8d",
+      "path": "data/multilingual/eng_laptop/dev.jsonl",
+      "bytes": 35622,
+      "records": 200,
+      "ids_sha256": "cd2a1373f9d0621241b782521eda1c22d4efb4d85c71746e04ad61048283eb5f",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "eng_laptop",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/eng/eng_laptop_train_alltasks.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "8cac1811b543999206f0f69c2ad6bf387bde12bbdc237946ace66c8f6be7d221",
+      "path": "data/multilingual/eng_laptop/train.jsonl",
+      "bytes": 1127767,
+      "records": 4076,
+      "ids_sha256": "46b30b902b603c9b0ec1cf5f7f629ea38aa7a212439477cfcd09310940b7db42",
+      "schema_keys": [
+        "ID",
+        "Quadruplet",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "eng_restaurant",
+      "split": "dev",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/eng/eng_restaurant_dev_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "c6dddb81b72208eab1ec36738fe3d8a484893d81e2187b40dfed286c408c8272",
+      "path": "data/multilingual/eng_restaurant/dev.jsonl",
+      "bytes": 38624,
+      "records": 200,
+      "ids_sha256": "a5352171b8e845699801f9e171f547890c54f1f906d60c7c525d6b90e8f8d684",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "eng_restaurant",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/eng/eng_restaurant_train_alltasks.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "bebab04e593f3f6afe76f144b897c85bcc2eb9749bfbfa1e0080e7d4e2d3985c",
+      "path": "data/multilingual/eng_restaurant/train.jsonl",
+      "bytes": 648560,
+      "records": 2284,
+      "ids_sha256": "5b2be0164fa666663e4ce1c13c9e7fbfc28be0550fe27e9020189ae2f4b13832",
+      "schema_keys": [
+        "ID",
+        "Quadruplet",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "jpn_finance",
+      "split": "dev",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/jpn/jpn_finance_dev_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "451f82b8265c116c86abd3cede3dc8bacc99c8d82058e371418ecde6cae1a333",
+      "path": "data/multilingual/jpn_finance/dev.jsonl",
+      "bytes": 74699,
+      "records": 200,
+      "ids_sha256": "b32a33f48c928539bf06605433acc570f222e153da428bdb0db3021fe5e85b76",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "jpn_finance",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/jpn/jpn_finance_train_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "8db33af07be8e193aed666afa4ad997960e5e1bdeb7a2f037c647a5623b1d8ed",
+      "path": "data/multilingual/jpn_finance/train.jsonl",
+      "bytes": 392557,
+      "records": 1024,
+      "ids_sha256": "af28da4ab949b2182a6f495f9208f7d852712df29dfc0cd14deff3b6a0d60b69",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "jpn_hotel",
+      "split": "dev",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/jpn/jpn_hotel_dev_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "7d44bf71829b3064aadba406b54382260173a29769c00701c6b4347a9c6eaace",
+      "path": "data/multilingual/jpn_hotel/dev.jsonl",
+      "bytes": 44619,
+      "records": 200,
+      "ids_sha256": "6408bc8805ce9101e1f8217653860a8c72eede6ba33717725e30177215b64cdf",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "jpn_hotel",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/jpn/jpn_hotel_train_alltasks.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "ec3dbffd24e1175fad20a3e5519427d4019ae346af7359f162176a1ce3bf39e5",
+      "path": "data/multilingual/jpn_hotel/train.jsonl",
+      "bytes": 545728,
+      "records": 1600,
+      "ids_sha256": "441975a498ed8f20bf2d6408649fcec24cbc4f738c74e03d296c336cefebce03",
+      "schema_keys": [
+        "ID",
+        "Quadruplet",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "rus_restaurant",
+      "split": "dev",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/rus/rus_restaurant_dev_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "963a3caff677c18c2f73e41aedf1378d9bdef32c74ff1bb74db1cf94943cff11",
+      "path": "data/multilingual/rus_restaurant/dev.jsonl",
+      "bytes": 16195,
+      "records": 56,
+      "ids_sha256": "53e7b0518e393e0adcf94f0f2352be1a0229152e7fa928178528d806a77342c2",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "rus_restaurant",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/rus/rus_restaurant_train_alltasks.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "a81c2e737a0ed8e3fcfee48864403a3339ab388b7ed545436f45a11ae878b92a",
+      "path": "data/multilingual/rus_restaurant/train.jsonl",
+      "bytes": 544594,
+      "records": 1240,
+      "ids_sha256": "5372118a068052ff3e2b825c30b3c5c3d4befc9062e5f0f7cd33f5e0883be557",
+      "schema_keys": [
+        "ID",
+        "Quadruplet",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "tat_restaurant",
+      "split": "dev",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/tat/tat_restaurant_dev_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "6ab8d395ef43b3c5cc1342fa9ebc307f3188ab1d4847a9ffd38f265c71bbb95f",
+      "path": "data/multilingual/tat_restaurant/dev.jsonl",
+      "bytes": 16255,
+      "records": 56,
+      "ids_sha256": "53e7b0518e393e0adcf94f0f2352be1a0229152e7fa928178528d806a77342c2",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "tat_restaurant",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/tat/tat_restaurant_train_alltasks.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "1f374e08dfd3fac61d9ca6935e185958f889a24a6690dacec6ff6497d4d54917",
+      "path": "data/multilingual/tat_restaurant/train.jsonl",
+      "bytes": 544387,
+      "records": 1240,
+      "ids_sha256": "5372118a068052ff3e2b825c30b3c5c3d4befc9062e5f0f7cd33f5e0883be557",
+      "schema_keys": [
+        "ID",
+        "Quadruplet",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "ukr_restaurant",
+      "split": "dev",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/ukr/ukr_restaurant_dev_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "f33e3158cb819db86cdd87546ef8cd4a2e1582f79ab9ad6cd02f207e172891a3",
+      "path": "data/multilingual/ukr_restaurant/dev.jsonl",
+      "bytes": 15334,
+      "records": 56,
+      "ids_sha256": "53e7b0518e393e0adcf94f0f2352be1a0229152e7fa928178528d806a77342c2",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "ukr_restaurant",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/ukr/ukr_restaurant_train_alltasks.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "6c1e4843fb9af233a1103c751b56b99596f724ef9309ff6156f4041e4560bff1",
+      "path": "data/multilingual/ukr_restaurant/train.jsonl",
+      "bytes": 538445,
+      "records": 1240,
+      "ids_sha256": "5372118a068052ff3e2b825c30b3c5c3d4befc9062e5f0f7cd33f5e0883be557",
+      "schema_keys": [
+        "ID",
+        "Quadruplet",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "zho_finance",
+      "split": "dev",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/zho/zho_finance_dev_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "77f8c1932021287f55b8e82a97759a413b7d43de51f94511c86233539da1010f",
+      "path": "data/multilingual/zho_finance/dev.jsonl",
+      "bytes": 73821,
+      "records": 200,
+      "ids_sha256": "b5698b4588e67c12d4b8d16f89542520e0e03a84cfb40921aedc532ee5d4a8c7",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "zho_finance",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/zho/zho_finance_train_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "53a964b8c380351d1b83e0ea6846908499ea834be90fecb4363577d0a4020673",
+      "path": "data/multilingual/zho_finance/train.jsonl",
+      "bytes": 356400,
+      "records": 1000,
+      "ids_sha256": "124f836747a943516c394fe95571bd78687acd3aa730a85abb2df062a24483eb",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "zho_laptop",
+      "split": "dev",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/zho/zho_laptop_dev_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "bc2595b579441145a04744de23cda74e59a80f2fe97aa6e3db71bc3e54ef4935",
+      "path": "data/multilingual/zho_laptop/dev.jsonl",
+      "bytes": 78031,
+      "records": 300,
+      "ids_sha256": "998538ce8988e0fddaea77fcaead12c5cf98bf1cdf0a44f6d85c891fc0e6c862",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "zho_laptop",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/zho/zho_laptop_train_alltasks.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "cb42521ee379ecfdbad87b2d2fd32eb4d5dc4add4b0693965325ec29e58009ca",
+      "path": "data/multilingual/zho_laptop/train.jsonl",
+      "bytes": 1289109,
+      "records": 3490,
+      "ids_sha256": "1a151e0b48b2c5f68fb30a1a05dfd0acecb566aeb674ccfbe0782b87220c18c6",
+      "schema_keys": [
+        "ID",
+        "Quadruplet",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "zho_restaurant",
+      "split": "dev",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/zho/zho_restaurant_dev_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "39136b07a0f86d4b1af63a45aefd79e64ff48bfa3c1ec7936371910d4d74585e",
+      "path": "data/multilingual/zho_restaurant/dev.jsonl",
+      "bytes": 79031,
+      "records": 300,
+      "ids_sha256": "0d167fc4be6e93e9d17094d01d8b76e786b58fcd8d3f2bd02842b5b2d74a20b5",
+      "schema_keys": [
+        "Aspect_VA",
+        "ID",
+        "Text"
+      ]
+    },
+    {
+      "dataset": "zho_restaurant",
+      "split": "train",
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/zho/zho_restaurant_train_alltasks.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "sha256": "6c3290734269f2bd4852daf57339fec7436af46cb93e3821c67f5926fd133849",
+      "path": "data/multilingual/zho_restaurant/train.jsonl",
+      "bytes": 1383417,
+      "records": 6050,
+      "ids_sha256": "95fd9f0839e22ea743c61752e878f7ed1b8425a22aabdef632295ef38eb8b1c0",
+      "schema_keys": [
+        "ID",
+        "Quadruplet",
+        "Text"
+      ]
+    }
+  ],
+  "test_inputs": {
+    "eng_restaurant": {
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/eng/eng_restaurant_test_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "source_blob_sha1": "a111eb102f9a5fe565fd8dcd415cb636324286c5",
+      "source_sha256": "ac117e7b0c10bea6a96f41167c07abba287b99db50514dc6e04199dc14e00245",
+      "input_sha256": "cc2d99b8fca49fd1dc66cba8330a2adbabebf00a5ed830b1b93662636b44b157",
+      "records": 1000,
+      "aspects": 1504,
+      "retained_fields": [
+        "ID",
+        "Text",
+        "Aspect"
+      ],
+      "raw_source_saved": false,
+      "blank_lines_ignored": 0,
+      "local_path": "data/official_test_inputs_v1/eng_restaurant.jsonl",
+      "bytes": 172629,
+      "automatic_download": false,
+      "reason": "Saved provenance does not establish upstream source is input-only; do not fetch potentially annotated test files."
+    },
+    "eng_laptop": {
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/eng/eng_laptop_test_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "source_blob_sha1": "c4b79217911d4de3a94b57892378bc3b28d0aa65",
+      "source_sha256": "40489da15c4db051f81efa5b1c1c1133a8bb0fcba7111fac57182537fafb31af",
+      "input_sha256": "35839bb42e08f66c27eab0cbbfb818b68124a8e99aaa42c5cc81f71f647b5a85",
+      "records": 1000,
+      "aspects": 1421,
+      "retained_fields": [
+        "ID",
+        "Text",
+        "Aspect"
+      ],
+      "raw_source_saved": false,
+      "blank_lines_ignored": 0,
+      "local_path": "data/official_test_inputs_v1/eng_laptop.jsonl",
+      "bytes": 179000,
+      "automatic_download": false,
+      "reason": "Saved provenance does not establish upstream source is input-only; do not fetch potentially annotated test files."
+    },
+    "jpn_hotel": {
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/jpn/jpn_hotel_test_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "source_blob_sha1": "d883333c45da7901621e6b10409a2a4d1687a699",
+      "source_sha256": "5ce11817f969f8e95f1a6d6a2b8ecad9928bf6b3792e96769204adcb8f6dc7dc",
+      "input_sha256": "72eb066887da6a63d3df58dbcac336be2f84fd69c22eae8897d59306c588ebe4",
+      "records": 800,
+      "aspects": 1092,
+      "retained_fields": [
+        "ID",
+        "Text",
+        "Aspect"
+      ],
+      "raw_source_saved": false,
+      "blank_lines_ignored": 0,
+      "local_path": "data/official_test_inputs_v1/jpn_hotel.jsonl",
+      "bytes": 140209,
+      "automatic_download": false,
+      "reason": "Saved provenance does not establish upstream source is input-only; do not fetch potentially annotated test files."
+    },
+    "jpn_finance": {
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/jpn/jpn_finance_test_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "source_blob_sha1": "6d48914bd2af8e3abee8be9a55eb2659bfa389b7",
+      "source_sha256": "3b5a7c8136109e778d1b5cb594d8b64f17bf990d5957735af6ce65c0685ea839",
+      "input_sha256": "9da5f862fed6c31382dee76b4d8ec4583c0469fbe6ae223a762b2bd19d382d62",
+      "records": 800,
+      "aspects": 1302,
+      "retained_fields": [
+        "ID",
+        "Text",
+        "Aspect"
+      ],
+      "raw_source_saved": false,
+      "blank_lines_ignored": 0,
+      "local_path": "data/official_test_inputs_v1/jpn_finance.jsonl",
+      "bytes": 259101,
+      "automatic_download": false,
+      "reason": "Saved provenance does not establish upstream source is input-only; do not fetch potentially annotated test files."
+    },
+    "rus_restaurant": {
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/rus/rus_restaurant_test_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "source_blob_sha1": "01fd354920748bfe298526f96dc812dc5a83ba3f",
+      "source_sha256": "160c1b95dc1bffee858aa7abb132d213c219ef991b46abbe0f76a2fa64e7a984",
+      "input_sha256": "be2ebea400ab8f63e5e27f96c1ff30f79d26cb4c0c1e98b274f7b835712e5581",
+      "records": 1072,
+      "aspects": 1637,
+      "retained_fields": [
+        "ID",
+        "Text",
+        "Aspect"
+      ],
+      "raw_source_saved": false,
+      "blank_lines_ignored": 0,
+      "local_path": "data/official_test_inputs_v1/rus_restaurant.jsonl",
+      "bytes": 259718,
+      "automatic_download": false,
+      "reason": "Saved provenance does not establish upstream source is input-only; do not fetch potentially annotated test files."
+    },
+    "tat_restaurant": {
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/tat/tat_restaurant_test_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "source_blob_sha1": "33bf2d40c348f072d82f015ca6a3c0136e6ed853",
+      "source_sha256": "f07684ec1b28b8fca18b367627ceb0adce993d1515de22b0e0e49be62ef8a17d",
+      "input_sha256": "bafc0d7dd0bc424568fc9d5001f73fcc4b865cc4ed10bfb1b654cd9a86163940",
+      "records": 1072,
+      "aspects": 1637,
+      "retained_fields": [
+        "ID",
+        "Text",
+        "Aspect"
+      ],
+      "raw_source_saved": false,
+      "blank_lines_ignored": 0,
+      "local_path": "data/official_test_inputs_v1/tat_restaurant.jsonl",
+      "bytes": 266344,
+      "automatic_download": false,
+      "reason": "Saved provenance does not establish upstream source is input-only; do not fetch potentially annotated test files."
+    },
+    "ukr_restaurant": {
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/ukr/ukr_restaurant_test_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "source_blob_sha1": "d29d2ce6e78b16e8ea823f04a5dfdb3bd10771de",
+      "source_sha256": "3ed95f55ab7d95a3c7b61df87c5e0267c734447c0dd2c2414955d672926f6643",
+      "input_sha256": "ad44049544be97fb6f1c49e20b6d5d84847e8054974dea12ce397c3ebba26d1c",
+      "records": 1072,
+      "aspects": 1637,
+      "retained_fields": [
+        "ID",
+        "Text",
+        "Aspect"
+      ],
+      "raw_source_saved": false,
+      "blank_lines_ignored": 0,
+      "local_path": "data/official_test_inputs_v1/ukr_restaurant.jsonl",
+      "bytes": 256293,
+      "automatic_download": false,
+      "reason": "Saved provenance does not establish upstream source is input-only; do not fetch potentially annotated test files."
+    },
+    "zho_restaurant": {
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/zho/zho_restaurant_test_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "source_blob_sha1": "f7131e99aa1bf97af129bfc907b0029a3c1559b3",
+      "source_sha256": "30ff607a2845198d44d64dbf391e7cdb410f51531406706c989c67b2e2ff661d",
+      "input_sha256": "884a00c0b6497ef73bbe75f872aba19d1fcb9a3729d9a9e0fd95fa45eac5da41",
+      "records": 1000,
+      "aspects": 1929,
+      "retained_fields": [
+        "ID",
+        "Text",
+        "Aspect"
+      ],
+      "raw_source_saved": false,
+      "blank_lines_ignored": 0,
+      "local_path": "data/official_test_inputs_v1/zho_restaurant.jsonl",
+      "bytes": 182332,
+      "automatic_download": false,
+      "reason": "Saved provenance does not establish upstream source is input-only; do not fetch potentially annotated test files."
+    },
+    "zho_laptop": {
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/zho/zho_laptop_test_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "source_blob_sha1": "27141d32a9b1dc757e1782bd753a948b2f8239b7",
+      "source_sha256": "dfe95464681b90205ec2dd961386f90de24aae3703d7e883e770354a04ca5415",
+      "input_sha256": "1cdf2604579959cc0ce1cf936774f0f0949a89e6803c49ab0d7b07374bd76904",
+      "records": 1000,
+      "aspects": 1673,
+      "retained_fields": [
+        "ID",
+        "Text",
+        "Aspect"
+      ],
+      "raw_source_saved": false,
+      "blank_lines_ignored": 1,
+      "local_path": "data/official_test_inputs_v1/zho_laptop.jsonl",
+      "bytes": 181337,
+      "automatic_download": false,
+      "reason": "Saved provenance does not establish upstream source is input-only; do not fetch potentially annotated test files."
+    },
+    "zho_finance": {
+      "url": "https://raw.githubusercontent.com/DimABSA/DimABSA2026/bdc93be1224106ae7d3eb95739c02a76ed4ae8a1/task-dataset/track_a/subtask_1/zho/zho_finance_test_task1.jsonl",
+      "revision": "bdc93be1224106ae7d3eb95739c02a76ed4ae8a1",
+      "source_blob_sha1": "0fb8ba32b3f6cbdc09726f8f251b2cf747fd7c6a",
+      "source_sha256": "bebd9de4b4fb99013441eb8e4b5b7a607b1b4db6dec264358249e7c1872b0a35",
+      "input_sha256": "2a01915c00b55bf0d89654aa0f47a5e38e1b1dcc6d9e23570113d0afc99a6329",
+      "records": 842,
+      "aspects": 2354,
+      "retained_fields": [
+        "ID",
+        "Text",
+        "Aspect"
+      ],
+      "raw_source_saved": false,
+      "blank_lines_ignored": 0,
+      "local_path": "data/official_test_inputs_v1/zho_finance.jsonl",
+      "bytes": 248405,
+      "automatic_download": false,
+      "reason": "Saved provenance does not establish upstream source is input-only; do not fetch potentially annotated test files."
+    }
+  },
+  "hidden_test_labels_allowed": false
+}
